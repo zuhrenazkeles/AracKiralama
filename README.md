@@ -288,9 +288,9 @@ This project was created to practise:
 
 ## Author
 
-**Ürün Asar**
 
-GitHub: [urunas](https://github.com/urunas)
+**Zührenaz Keleş**
+
 
 ---
 
